@@ -20,7 +20,13 @@ It is possible for this to fail to place the desired number of mobs depending on
 ### `spawn <mob> -p|--place`
 Allows for manual placing of the mob.
 ## `affect`
-TODO
+### `affect <buff> [<duration>] [<method> [<args..>]]`
+Attaches the specified buff to a chosen character.
+
+Specifying `<duration>` (a double value) will attempt to call the method `Buff.affect(target,buff,duration)` where `target` is the specified character. This method only works for FlavourBuffs, however. In the case of non-FlavourBuffs, the scroll will attempt to guess the proper method to use, calling the methods `#set`, `#reset`, `#prolong`, and `#extend` (in that order), and using the first one that matches a valid method for that buff. If none of those are valid, the user must manually specify the correct method to use by using the `<method>` functionality.
+
+If `<method>` is provided, it is called after the buff is successfully attached. An invalid input for `<method>` will result in a warning.
+
 ## `seed`
 ### `seed <blob> [<amount>]`
 Places `<amount>` (an integer value) units of the desired blob on a chosen tile. 
