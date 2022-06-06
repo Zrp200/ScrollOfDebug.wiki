@@ -1,4 +1,4 @@
-The `give`, `spawn`, and `use` commands support **methods** as their last inputs.
+The `give`, `spawn`, `affect`, and `use` commands support **methods** as their last inputs.
 
 Methods are object-specific actions used by the game to implement behaviors.
 
