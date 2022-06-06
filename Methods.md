@@ -11,7 +11,7 @@ The following is an inspection of the class TengusMask:
 
 <img alt="image" src="https://user-images.githubusercontent.com/7078074/172238394-8fcd31d5-ce55-4541-a632-e081781813ca.png">
 
-Any of the shown methods are valid substitute for `[METHOD [args]]` when utilizing TengusMask in `give` or `use`. To use `choose` to select a subclass, in the case, one could write `use tengusmask choose gladiator`.
+Any of the shown methods are valid substitutes for `[METHOD [args]]` when utilizing TengusMask in `give` or `use`. To use `choose` to select a subclass, in the case, one could write `use tengusmask choose gladiator`.
 
 That said, many of the methods do nothing, as they are often written to be used in very specific circumstances rather than on the fly.
 
