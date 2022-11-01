@@ -18,3 +18,5 @@ APK support can be added effortlessly to an existing PC-only implementation of S
 
 ## Subtrees
 The `master` branch can be directly pulled into an implementing repository if the offset is `core/src/main/java/com/zrp200/scrollofdebug/`. 
+
+This requires manually applying code to add Scroll of Debug to a player's inventory and doesn't have android support by default. However, the subtree method does not make any assumptions about the actual commit history of the project: if the code structure matches what Scroll of Debug expects, it should just work.
