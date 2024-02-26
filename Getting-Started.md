@@ -17,12 +17,13 @@ The PC-only branches neglect android support, but in exchange their footprint in
 
 For personal testing only, you should only need this implementation.
 
+As of [v2.0](https://github.com/Zrp200/ScrollOfDebug/commit/44c155a77dd7020121ccc0809b95681d6afb4211) classes can also be manually loaded into this implementation of scroll of debug when ran on other platforms by typing out their full (case-sensitive) package name, after which they'll be able to be used as normal.
 ### APK Support
 Android support can be provided by pulling in the corresponding branch. It is much more invasive, requiring changes in the `SPD-Classes` and `android` modules.
 
 APK support is useful if you want to distribute Scroll of Debug versions of your project to testers.
 
-APK support can be added effortlessly to an existing PC-only implementation of ScrollOfDebug by simply merging the corresponding branch into your project.
+APK support can be added to an existing PC-only implementation of ScrollOfDebug by merging the corresponding branch into your project.
 
 ## Subtrees
 The `master` branch can be directly pulled into an implementing repository if the offset is `core/src/main/java/com/zrp200/scrollofdebug/`. 
