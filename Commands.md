@@ -41,3 +41,9 @@ An alias for `inspect`.
 
 ## `inspect`
 Gives a window showing all supported methods of a given class.
+
+## `macro`
+### `macro <name>`
+Define a new macro, or change an existing one. Submitting a blank macro will delete it if it already exists.
+### `macro`
+Gives a list of all macros currently defined.
